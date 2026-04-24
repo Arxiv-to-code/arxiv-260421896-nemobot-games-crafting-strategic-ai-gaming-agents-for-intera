@@ -1,0 +1,89 @@
+# Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models
+
+> Unofficial implementation scaffold — arXiv:2604.21896
+
+[![arXiv](https://img.shields.io/badge/arXiv-2604.21896-b31b1b.svg)](https://arxiv.org/abs/2604.21896)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue)]()
+
+## Paper
+
+**Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models**  
+Chee Wei Tan, Yuchen Wang, Shangxin Guo  
+[https://arxiv.org/abs/2604.21896](https://arxiv.org/abs/2604.21896)
+
+### Abstract
+
+This paper introduces a new paradigm for AI game programming, leveraging large language
+models (LLMs) to extend and operationalize Claude Shannon's taxonomy of game-playing
+machines. Central to this paradigm is Nemobot, an interactive agentic engineering
+environment that enables users to create, customize, and deploy LLM-powered game agents
+while actively engaging with AI-driven strategies. The LLM-based chatbot, integrated
+within Nemobot, demonstrates its capabilities across four distinct classes of games. For
+dictionary-based games, it compresses state-action mappings into efficient, generalized
+models for rapid adaptability. In rigorously solvable games, it employs mathematical
+reasoning to compute optimal strategies and generates human-readable explanations for its
+decisions. For heuristic-based games, it synthesizes strategies by combining insights from
+classical minimax algorithms (see, e.g., shannon1950chess) with crowd-sourced data.
+Finally, in learning-based games, it utilizes reinforcement learning with human feedback
+and self-critique to iteratively refine strategies through trial-and-error and imitation
+learning. Nemobot amplifies this framework by offering a programmable environment where
+users can experiment with tool-augmented generation and fine-tuning of strategic game
+agents. From strategic games to role-playing games, Nemobot demonstrates how AI agents can
+achieve a form of self-programming by integrating crowdsourced learning and human
+creativity to iteratively refine their own logic. This represents a step toward the long-
+term goal of self-programming AI.
+
+---
+
+## Overview
+
+This repository provides a structured implementation scaffold for the above paper.
+The core algorithms are stubbed out — contributions to complete the implementation are welcome.
+
+## Project Structure
+
+```
+.
+├── main.py              # Entry point (train / eval / infer)
+├── requirements.txt     # Python dependencies
+├── config.yaml          # Hyperparameter config
+├── data/                # Dataset directory (not included)
+└── outputs/             # Training outputs
+```
+
+## Quick Start
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Train (stub — implement main.py first)
+python main.py --mode train --config config.yaml
+
+# Eval
+python main.py --mode eval --checkpoint outputs/checkpoints/best.pt
+```
+
+## Implementation Status
+
+| Component | Status | Notes |
+|-----------|--------|-------|
+| Model architecture | 🚧 Stub | See `Model.forward()` in main.py |
+| Training loop | 🚧 Stub | See `train()` in main.py |
+| Data loading | 🚧 Stub | See `load_data()` in main.py |
+| Evaluation | 🚧 Stub | See `Model.evaluate()` in main.py |
+
+## Citation
+
+```bibtex
+@article{nemobot2026,
+  title={Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models},
+  author={Chee Wei Tan and Yuchen Wang and Shangxin Guo},
+  journal={arXiv preprint arXiv:2604.21896},
+  year={2026}
+}
+```
+
+## License
+
+MIT

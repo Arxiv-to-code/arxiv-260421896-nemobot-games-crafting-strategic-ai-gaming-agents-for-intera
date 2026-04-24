@@ -1,0 +1,26 @@
+# Configuration for Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models
+# Reference: https://arxiv.org/abs/2604.21896
+
+model:
+  # Model architecture params — fill in from paper
+  hidden_dim: 512
+  num_layers: 6
+  num_heads: 8
+  dropout: 0.1
+
+training:
+  batch_size: 32
+  learning_rate: 1.0e-4
+  num_epochs: 10
+  warmup_steps: 1000
+  gradient_clip: 1.0
+  seed: 42
+
+data:
+  train_path: data/train
+  eval_path: data/eval
+  max_length: 512
+
+output:
+  checkpoint_dir: outputs/checkpoints
+  log_dir: outputs/logs
